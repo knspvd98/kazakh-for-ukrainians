@@ -148,10 +148,6 @@ BASE_PATH=/your-path/ npm run build
 
 Learning progress is stored only in the learner's browser using local storage and an IndexedDB backup. The application does not send lesson results to an external server.
 
-## Contributing
-
-Development guidelines are available in [CONTRIBUTING.md](./CONTRIBUTING.md). Run `npm run check` before opening a pull request.
-
 ## License
 
 The project and its educational materials are protected by copyright. See [LICENSE](./LICENSE) for details.
