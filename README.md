@@ -18,7 +18,7 @@ An interactive Kazakh course for Ukrainian speakers. It has 52 lessons from the 
 - Look up grammar, ending patterns, vocabulary, and everyday phrases. Review words with flashcards.
 - In **Майстерня**, choose a noun, number, and case to see how endings combine, then answer short questions about the form.
 
-[![The word workshop shows how the Kazakh noun for school takes plural and locative endings](docs/word-workshop.png)](docs/word-workshop.png)
+[![Course homepage with Ukrainian explanations, the start-learning action and progress](docs/home.jpg)](docs/home.jpg)
 
 | In the course | What you can do |
 | :--- | :--- |
