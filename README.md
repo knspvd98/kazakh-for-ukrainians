@@ -1,14 +1,31 @@
-# Kazakh through Ukrainian
+<img src="docs/header.svg" width="100%" alt="Қазақша / Українською — Kazakh for Ukrainians.">
+
+<p align="center">
+  <a href="https://knspvd98.github.io/kazakh-for-ukrainians/"><img src="https://img.shields.io/badge/Open_the_course-1b6b77?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white" alt="Open the course"></a>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/React-245e73?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React">
+  <img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/52_lessons-8b6c28?style=flat-square" alt="52 lessons">
+  <img src="https://img.shields.io/badge/Offline_audio-386f66?style=flat-square" alt="Offline audio">
+</p>
 
 An interactive Kazakh course for Ukrainian speakers. It has 52 lessons from the first words and phrases through an A2/B1 bridge, with explanations in Ukrainian and practice in Kazakh.
 
-[Open the course](https://knspvd98.github.io/kazakh-for-ukrainians/)
+## Learn, practise, review
 
 - Work through dialogues, grammar examples, listening exercises, and quizzes with immediate feedback.
 - Look up grammar, ending patterns, vocabulary, and everyday phrases. Review words with flashcards.
 - In **Майстерня**, choose a noun, number, and case to see how endings combine, then answer short questions about the form.
 
 [![The word workshop shows how the Kazakh noun for school takes plural and locative endings](docs/word-workshop.png)](docs/word-workshop.png)
+
+| In the course | What you can do |
+| :--- | :--- |
+| **Lessons** | Follow Ukrainian explanations, dialogues and Kazakh examples. |
+| **Practice** | Answer quizzes, build word forms and receive immediate feedback. |
+| **Reference** | Revisit grammar, ending patterns, vocabulary and everyday phrases. |
+| **Review** | Practise flashcards and track progress in your browser. |
 
 ## Offline study and progress
 
