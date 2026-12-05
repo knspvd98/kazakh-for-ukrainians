@@ -1,4 +1,4 @@
-<img src="docs/header.svg" width="100%" alt="Қазақша / Українською — Kazakh for Ukrainians.">
+<img src="docs/header.jpg" width="100%" alt="Kazakh for Ukrainians — 52 interactive lessons, listening practice, and offline audio for Ukrainian speakers">
 
 <p align="center">
   <a href="https://knspvd98.github.io/kazakh-for-ukrainians/"><img src="https://img.shields.io/badge/Open_the_course-1b6b77?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white" alt="Open the course"></a>
